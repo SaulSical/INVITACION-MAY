@@ -8,8 +8,8 @@ export const config = Object.freeze({
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venueQuery)}`,
   bankAlias: "",
   whatsappNumber: "50238912806",
-  audioPath: "audio/Dick Bakker Orchestra - Can't Take My Eyes Off You.mp3",
-  audioStartSecond: 4,
+  audioPath: "audio/Danny & Harold, Donna - El Vals de las Mariposas (A Todo Ritmo (Actuación TVE)) (1).mp3",
+  audioStartSecond: 0,
   carouselInterval: 5000,
   messages: Object.freeze({
     copied: "Alias copiado.",
