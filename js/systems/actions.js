@@ -1,5 +1,5 @@
 import { config } from "./config.js";
-import { showToast } from "./notifications.js";
+import { showInputDialog, showToast } from "./notifications.js";
 
 const openWhatsApp = (message, phoneNumber = "") => {
   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
@@ -35,26 +35,38 @@ export function initActions(root = document) {
         showToast(config.messages.locationOpened);
         break;
       case "recommend-song": {
-        const song = window.prompt(config.messages.songPrompt);
-        if (song?.trim()) {
-          openWhatsApp(
-            `Hola, recomiendo esta canción para la playlist de los XV de ${config.celebrantName}: ${song.trim()}`,
-            config.whatsappNumber
-          );
+        const song = await showInputDialog({
+          title: config.messages.songDialogTitle,
+          message: config.messages.songPrompt,
+          placeholder: config.messages.songPlaceholder,
+          submitLabel: config.messages.songSubmit,
+          cancelLabel: config.messages.dialogCancel,
+          validate: (value) => value ? "" : config.messages.songRequired
+        });
+        if (song) {
+          const message = config.messages.songRecommendation
+            .replace("{name}", config.celebrantName)
+            .replace("{song}", song);
+          openWhatsApp(message, config.whatsappNumber);
           showToast(config.messages.songShared);
         }
         break;
       }
       case "rsvp": {
-        const fullName = window.prompt(config.messages.rsvpNamePrompt)?.trim();
-        if (!fullName) {
-          showToast(config.messages.rsvpNameRequired);
-          break;
-        }
-        if (fullName.split(/\s+/).length < 2) {
-          showToast(config.messages.rsvpNameNeedsSurname);
-          break;
-        }
+        const fullName = await showInputDialog({
+          title: config.messages.rsvpDialogTitle,
+          message: config.messages.rsvpNamePrompt,
+          placeholder: config.messages.rsvpNamePlaceholder,
+          submitLabel: config.messages.rsvpSubmit,
+          cancelLabel: config.messages.dialogCancel,
+          autocomplete: "name",
+          validate: (value) => {
+            if (!value) return config.messages.rsvpNameRequired;
+            if (value.split(/\s+/).length < 2) return config.messages.rsvpNameNeedsSurname;
+            return "";
+          }
+        });
+        if (!fullName) break;
         const message = config.messages.rsvp
           .replace("{fullName}", fullName)
           .replace("{name}", config.celebrantName);
