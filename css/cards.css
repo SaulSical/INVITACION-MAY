@@ -1,0 +1,40 @@
+.countdown { padding-top: 66px; padding-bottom: 69px; color: var(--cream); background: radial-gradient(ellipse at 50% 0, #8a445044, transparent 60%), linear-gradient(140deg, var(--wine-800), var(--wine-950)); }
+.countdown__heading { margin: 2px 0 31px; color: #f5e8d7; font-size: clamp(2.65rem, 9vw, 3.7rem); }
+.countdown__clock { display: flex; align-items: flex-start; justify-content: center; gap: clamp(10px, 4vw, 25px); }
+.countdown__unit { display: flex; flex-direction: column; gap: 8px; }
+.countdown__unit span { color: var(--gold-bright); font-family: var(--serif); font-size: clamp(2.35rem, 10vw, 3.5rem); line-height: 1; }
+.countdown__unit small { color: #f5e8d7c9; font-size: .5rem; letter-spacing: .16em; }
+.countdown__clock > b { padding-top: 3px; color: #d8bf8e; font-family: var(--serif); font-size: 2rem; font-weight: 400; }
+.countdown__note { margin-top: 28px; color: #f0dfc2; font-family: var(--serif); font-size: .82rem; font-style: italic; }
+.countdown__sparkle { position: absolute; top: 30px; right: 32px; color: var(--gold-bright); font-size: 1.5rem; animation: soft-glow 3.5s infinite; }
+.details { padding-top: 71px; padding-bottom: 77px; }
+.details__heading { margin: 3px 0 30px; }
+.details__grid { display: grid; grid-template-columns: minmax(0, 340px); justify-content: center; gap: 54px; }
+.rsvp-card-slot { display: contents; }
+.info-card { position: relative; display: flex; min-height: 220px; flex-direction: column; align-items: center; justify-content: center; padding: 52px 24px 28px; border: 0; border-radius: 17px; color: #f8efe1; background: linear-gradient(145deg, #741b32, #5b1429 82%); box-shadow: 0 11px 24px #3a172022; transition: transform .35s ease, box-shadow .35s ease; }
+.details__grid .info-card { opacity: 1; transform: none; }
+.info-card:hover { transform: translateY(-4px); box-shadow: 0 16px 29px #3a172033; }
+.details__grid .info-card:hover { transform: translateY(-4px); }
+.info-card__tab { position: absolute; top: -34px; left: 50%; display: grid; width: 68px; height: 68px; place-items: center; border: 0; border-radius: 50%; background: #741b32; transform: translateX(-50%); }
+.info-card__tab-image { width: 27px; height: 27px; object-fit: contain; }
+.info-card__eyebrow { display: block; margin-bottom: 8px; color: var(--gold-bright); font-size: .5rem; letter-spacing: .19em; }
+.info-card h3 { color: #fff7ea; font-family: var(--script); font-size: 2.15rem; font-weight: 400; line-height: 1.15; }
+.info-card__detail { margin-top: 10px; color: #f0e4d4; font-family: var(--serif); font-size: .9rem; line-height: 1.7; }
+.info-card { text-align: center; }
+.info-card__detail strong { color: #fff8ea; font-weight: 500; }
+.info-card__time { margin-top: 11px; color: #e1c894; font-size: .69rem; letter-spacing: .04em; }
+.gold-button { display: inline-flex; min-height: 39px; align-items: center; justify-content: center; gap: 13px; margin-top: 19px; padding: 0 24px; border: 2px solid #f2dfa9; border-radius: 999px; background: linear-gradient(135deg, #e6d09b, #b89250 58%, #d9bd7c); box-shadow: inset 0 1px #fff9d9, inset 0 -2px #8d6a38, 0 4px 10px #1e080d36; color: #3d1b20; cursor: pointer; font-size: .59rem; font-weight: 600; letter-spacing: .12em; }
+.gold-button span { font-size: .9rem; }
+.dress-swatches { display: flex; justify-content: center; gap: 8px; margin: 16px auto 10px; }
+.dress-swatches i { width: 16px; height: 16px; border: 1px solid #f5e9d2a8; border-radius: 50%; background: #4b1828; }
+.dress-swatches i:nth-child(2) { background: #a51f35; }
+.dress-swatches i:nth-child(3) { background: #c7a66a; }
+.dress-code__style { margin-top: 4px; color: #fff7ea; font-size: .8rem; font-weight: 600; letter-spacing: .24em; }
+.dress-code__label { display: block; margin-top: 18px; color: var(--gold-bright); font-size: .53rem; font-weight: 600; letter-spacing: .16em; }
+.info-card__small { max-width: 280px; margin-inline: auto; color: #dfd0bf; font-family: var(--serif); font-size: .78rem; font-style: italic; line-height: 1.55; }
+.info-card--playlist h3 { max-width: 300px; margin: 0 auto; font-size: 2rem; line-height: 1.2; }
+.info-card--playlist .info-card__detail { max-width: 250px; margin: 10px auto 0; }
+.info-card--rsvp h3 { max-width: 290px; margin-inline: auto; }
+.info-card--rsvp .info-card__detail { max-width: 270px; margin-inline: auto; }
+.floral--details { right: -42px; bottom: 13px; transform: rotate(-30deg); }
+@media (min-width: 540px) { .info-card { padding-inline: 24px; } }

@@ -1,0 +1,27 @@
+.hero { min-height: 760px; padding-top: 68px; padding-bottom: 52px; color: var(--cream); background: radial-gradient(ellipse at 50% 25%, #792d405c, transparent 48%), linear-gradient(155deg, var(--wine-800), var(--wine-950) 82%); }
+.hero::before, .hero::after { position: absolute; z-index: -1; width: 320px; height: 320px; border: 1px solid #c7a66a25; border-radius: 50%; content: ""; }
+.hero::before { top: -185px; left: -180px; box-shadow: 0 0 0 18px #c7a66a0c, 0 0 0 38px #c7a66a0a; }
+.hero::after { right: -200px; bottom: -175px; box-shadow: 0 0 0 18px #c7a66a0c, 0 0 0 38px #c7a66a0a; }
+.hero__eyebrow, .hero__footer { color: var(--gold-bright); font-size: .55rem; font-weight: 500; letter-spacing: .23em; }
+.hero__ornament { display: flex; align-items: center; justify-content: center; gap: 13px; margin: 27px auto 9px; color: var(--gold); font-size: .65rem; }
+.hero__ornament i { width: 50px; border-top: 1px solid #c7a66a8c; }
+.hero__invites { color: #f0dfc2; font-family: var(--serif); font-size: 1rem; font-style: italic; }
+.hero__name { margin: 1px 0 -7px; color: #fff5e4; font-family: var(--script); font-size: clamp(5.8rem, 21vw, 8.5rem); font-weight: 400; line-height: 1.15; text-shadow: 0 5px 28px #16070c6e; }
+.hero__turns { color: #ead9bf; font-family: var(--serif); font-size: 1.06rem; letter-spacing: .09em; }
+.hero__turns span { color: var(--gold-bright); font-size: 1.4rem; font-style: italic; }
+.music-card { display: flex; align-items: center; gap: 14px; width: min(100%, 365px); margin: 34px auto 29px; padding: 15px 16px; border: 1px solid #e2c88a5c; border-radius: 5px; background: linear-gradient(115deg, #fffaf00c, #fffaf003); text-align: left; box-shadow: 0 12px 35px #16070c28, inset 0 1px #fff2; }
+.music-card__play { display: grid; flex: 0 0 38px; width: 38px; height: 38px; place-items: center; border: 1px solid var(--gold-bright); border-radius: 50%; background: #c7a66a16; color: var(--gold-bright); cursor: pointer; }
+.music-card__play-icon { padding-left: 2px; font-size: .75rem; }
+.music-card__info { flex: 1; min-width: 0; }
+.music-card__label { display: block; color: var(--gold-bright); font-size: .47rem; letter-spacing: .13em; }
+.music-card__track { display: block; margin: 3px 0 8px; color: #fff7e9; font-family: var(--serif); font-size: .84rem; }
+.music-card__progress { height: 2px; overflow: hidden; background: #fff4; }
+.music-card__progress i { display: block; width: 42%; height: 100%; background: var(--gold-bright); animation: music-wave 5s ease-in-out infinite alternate; }
+.music-card__time { display: flex; justify-content: space-between; margin-top: 3px; color: #f2e8d5a6; font-size: .5rem; }
+.music-card__note { color: var(--gold-bright); font-family: var(--serif); font-size: 1.25rem; }
+.hero__poem { color: #f3e9da; font-family: var(--serif); font-size: .97rem; line-height: 1.8; }
+.hero__poem em { color: #e3c98d; font-size: .84rem; }
+.hero__monogram { display: grid; width: 52px; height: 52px; margin: 30px auto 15px; place-items: center; border: 1px solid #d7b8759c; border-radius: 50%; color: var(--gold-bright); font-family: var(--serif); font-size: 1.1rem; font-style: italic; }
+.hero__footer { font-size: .48rem; letter-spacing: .2em; }
+.floral--hero { right: -26px; bottom: 105px; color: #d4b16c; animation: float-flower 7s ease-in-out infinite; }
+@media (max-width: 600px) { .hero { min-height: 730px; } }

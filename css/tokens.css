@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light;
+  --wine-950: #2c0c16;
+  --wine-900: #39101d;
+  --wine-800: #4b1828;
+  --wine-700: #68263a;
+  --gold: #c7a66a;
+  --gold-bright: #e4cc91;
+  --cream: #f7f0e4;
+  --paper: #fbf7ef;
+  --ink: #402a2b;
+  --script: "Great Vibes", "Brush Script MT", cursive;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}
